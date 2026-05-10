@@ -1,0 +1,11 @@
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/bin/Debug/net10.0/HyperQuant.Connector.deps.json
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/bin/Debug/net10.0/HyperQuant.Connector.dll
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/bin/Debug/net10.0/HyperQuant.Connector.pdb
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/HyperQuant.Connector.GeneratedMSBuildEditorConfig.editorconfig
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/HyperQuant.Connector.AssemblyInfoInputs.cache
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/HyperQuant.Connector.AssemblyInfo.cs
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/HyperQuant.Connector.csproj.CoreCompileInputs.cache
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/HyperQuant.Connector.dll
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/refint/HyperQuant.Connector.dll
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/HyperQuant.Connector.pdb
+/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/obj/Debug/net10.0/ref/HyperQuant.Connector.dll

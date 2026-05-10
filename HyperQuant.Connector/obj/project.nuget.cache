@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "gyg9K8cExRg=",
+  "success": true,
+  "projectFilePath": "/home/declensice/Documents/backupC#/HyperQuant/HyperQuant.Connector/HyperQuant.Connector.csproj",
+  "expectedPackageFiles": [
+    "/home/declensice/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.4/microsoft.aspnetcore.app.ref.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
