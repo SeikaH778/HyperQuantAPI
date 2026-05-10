@@ -1,0 +1,6 @@
+@HyperQuantAPI_HostAddress = http://localhost:5201
+
+GET {{HyperQuantAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
